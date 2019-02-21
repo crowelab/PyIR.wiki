@@ -1,11 +1,11 @@
 ## _High frequency of shared clonotypes in human B cell receptor repertoires_
 - [Source code (Recombinator and additional scripts)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/SOURCECODE-2017-09-12766.tgz)
 
-###Adaptive Biotechnologies data sets (FASTA)
+### Adaptive Biotechnologies data sets (FASTA)
 
 - [HIP2](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP2-BCR-ADAPTIVE.tgz)
 
-###Synthetic data sets created using Recombinator
+### Synthetic data sets created using Recombinator
 
 - [Full set of synthetic clonotypes for HIP1 (broken down by CDR3 length)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP1-FULL-REPERTOIRE-BROKEN-DOWN-BY-CDR3-LENGTH.tar)
 
