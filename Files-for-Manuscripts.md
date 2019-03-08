@@ -5,17 +5,6 @@
 
 - [HIP2](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP2-BCR-ADAPTIVE.tgz)
 
-### Experimental CORD data sets
-
-#### CORD1
-- [23978-114.csv.gz](https://vumc.box.com/s/i8xgtj9fodubp1b0tyr78qa6b42ai3l8)
-
-#### CORD2
-- [23981-114.csv.gz](https://vumc.box.com/s/1id5kb1qt08hylmcz6xwzdk47uvvyrsa)
-
-#### CORD3
-- [23984-114.csv.gz](https://vumc.box.com/s/nj1i9jmdtqy3u2p6utwbicuzkce2x8kc)
-
 ### Synthetic data sets created using Recombinator
 
 - [Full set of synthetic clonotypes for HIP1 (broken down by CDR3 length)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP1-FULL-REPERTOIRE-BROKEN-DOWN-BY-CDR3-LENGTH.tar)
@@ -285,5 +274,20 @@
 - [contig_run_82_sampleid_22146_vendor_AbHelix_chain_IG3.fastq.gz](https://vumc.box.com/s/49hlr2ib8eohce52x90os4srqw3jmx2e)
 - [contig_run_82_sampleid_22145_vendor_AbHelix_chain_IG2.fastq.gz](https://vumc.box.com/s/jpfcur4z5pa39vd54j7yf8zysci65sqk)
 - [contig_run_82_sampleid_22144_vendor_AbHelix_chain_IG1.fastq.gz](https://vumc.box.com/s/wzrpj6nw8myyqduq8qe93j87bbdj13j0)
+
+### CSV files for CORD data sets
+
+#### CORD1
+- [23978-114.csv.gz](https://vumc.box.com/s/i8xgtj9fodubp1b0tyr78qa6b42ai3l8)
+
+#### CORD2
+- [23981-114.csv.gz](https://vumc.box.com/s/1id5kb1qt08hylmcz6xwzdk47uvvyrsa)
+
+#### CORD3
+- [23984-114.csv.gz](https://vumc.box.com/s/nj1i9jmdtqy3u2p6utwbicuzkce2x8kc)
+
+### CSV file for Run 112
+
+- [ RUN112-FILTERED-ProcessedConsensusSequences.csv.gz](https://vumc.box.com/s/30ve6j4fjydr21s5fy4bubyv60ckfeua)
 
 All other data is available upon request.
