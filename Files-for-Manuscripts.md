@@ -5,6 +5,17 @@
 
 - [HIP2](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP2-BCR-ADAPTIVE.tgz)
 
+### Experimental CORD data sets
+
+#### CORD1
+- [23978-114.csv.gz](https://vumc.box.com/s/i8xgtj9fodubp1b0tyr78qa6b42ai3l8)
+
+#### CORD2
+- [23981-114.csv.gz](https://vumc.box.com/s/1id5kb1qt08hylmcz6xwzdk47uvvyrsa)
+
+#### CORD3
+- [23984-114.csv.gz](https://vumc.box.com/s/nj1i9jmdtqy3u2p6utwbicuzkce2x8kc)
+
 ### Synthetic data sets created using Recombinator
 
 - [Full set of synthetic clonotypes for HIP1 (broken down by CDR3 length)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP1-FULL-REPERTOIRE-BROKEN-DOWN-BY-CDR3-LENGTH.tar)
