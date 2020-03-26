@@ -1,8 +1,8 @@
-## Zenodo Release
-- https://zenodo.org/record/2537075#.XnzO8IhKiUk
-
 ## _High frequency of shared clonotypes in human B cell receptor repertoires_
 - [Source code (Recombinator and additional scripts)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/SOURCECODE-2017-09-12766.tgz)
+
+### Zenodo Release
+- https://zenodo.org/record/2537075#.XnzO8IhKiUk
 
 ### Adaptive Biotechnologies data sets (FASTA)
 
