@@ -10,17 +10,17 @@ To run on a smaller subset of data (recommended):
 
 `head -n 20000000 synth01.fasta > synth01-10M.fasta`
 
-##System Requirements
+## System Requirements
 Each FASTA file from the Great Repertoire Project is 100 million sequences or about 37GB. Plan to have at least 1TB of hard disk space available if you will also test this data using the MiAIRR TSV or JSON output options.
 
 Memory usage was benchmarked for subsets of this data set totaling 10M, 50M, and 100M sequences:
 When saving to file, the analysis uses about 40-50MB per thread, depending on chunk size. In our 224 thread tests for 50 and 100M sequences, 10-12GB of RAM usage was common. However, for use with a dictionary output for the API, the entire data structure will be stored in memory. The following ranges should be considered:
 
-##Memory usage
+## Memory usage
 * 10 million: 25-50GB
 * 50 million: 75-150GB
 * 100 million: 175-300GB
 
-#Data Availability:
+## Data Availability:
 * https://github.com/briney/grp_paper
 * Briney, B., Inderbitzin, A., Joyce, C. et al. Commonality despite exceptional diversity in the baseline human antibody repertoire. Nature 566, 393–397 (2019). https://doi.org/10.1038/s41586-019-0879-y
