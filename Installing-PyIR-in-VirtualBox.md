@@ -23,8 +23,11 @@ Open a terminal and run this command to get started:
 Follow along with the instructions, installing any other packages as prompted. I chose to use the global installation option and default setup path like this: 
 
 `git clone https://github.com/crowelab/PyIR `
+
 `cd PyIR/ `
+
 `sudo pip3 install . `
+
 `sudo pyir setup `
 
 sudo permission is required for setup if the global installation option is chosen. It is not required for normal operations in PyIR or running setup using the single user option. 
