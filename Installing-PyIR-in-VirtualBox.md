@@ -18,7 +18,7 @@ Skip all post-installation questions about location sharing and linking in accou
 
 Open a terminal and run this command to get started: 
 
-`sudo apt-install python3-pip git `
+`sudo apt install python3-pip git `
 
 Follow along with the instructions, installing any other packages as prompted. I chose to use the global installation option and default setup path like this: 
 
