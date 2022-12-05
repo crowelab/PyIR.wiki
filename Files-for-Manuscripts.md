@@ -16,9 +16,9 @@
 
 - [Full set of synthetic clonotypes for HIP3 (broken down by CDR3 length)](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/HIP3-FULL-REPERTOIRE-BROKEN-DOWN-BY-CDR3-LENGTH.tar)
 
-- [500 subsampled heavy chain V3DJ clonotypes for HIP1](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP1.tar)
-- [500 subsampled heavy chain V3DJ clonotypes for HIP2](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP2.tar) 
-- [500 subsampled heavy chain V3DJ clonotypes for HIP3](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP3.tar)
+- [500 subsampled heavy chain V3DJ clonotypes for HIP1](https://crowelab-datasets-for-publication.s3.amazonaws.com/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP1.tar)
+- [500 subsampled heavy chain V3DJ clonotypes for HIP2](https://crowelab-datasets-for-publication.s3.amazonaws.com/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP2.tar) 
+- [500 subsampled heavy chain V3DJ clonotypes for HIP3](https://crowelab-datasets-for-publication.s3.amazonaws.com/HIP/HIP1-3_BCR/SYNTHETICS/FIGURE2B-SUBSAMPLED-SYNTHETIC-HIP3.tar)
 
 - [100 sampled heavy chain V3DJ clonotypes for CORD1, CORD2 and CORD3](https://s3.amazonaws.com/crowelabpublicdataforpublications/HIP/CORD1-3_BCR/SYNTHETIC-CORDS.tgz)
 
